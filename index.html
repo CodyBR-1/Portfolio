@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cody Riley </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="top-nav">
+    <div class="nav-brand">
+      <img src="assets/titans/Nightwing.png" alt="Nightwing" class="brand-badge" />
+      <span class="brand-name">Cody Riley</span>
+    </div>
+    <div class="nav-links">
+      <a href="#intro" class="nav-link active" data-target="intro">Introduction</a>
+      <a href="#projects" class="nav-link" data-target="projects">Projects</a>
+      <a href="#background" class="nav-link" data-target="about">About Me</a>
+      <a href="#links" class="nav-link" data-target="links">Resume &amp; Links</a>
+    </div>
+  </nav>
+
+  <section id="intro" class="slide hero-slide" data-section="intro">
+    <div class="hero-container">
+      <div class="hero-text">
+        <span class="status-pill">Available For Internships</span>
+        <h1 class="hero-title">Cody Riley</h1>
+        <p class="hero-bio">
+          Looking beyond the surface for solutions
+        </p>
+        <div class="hero-actions">
+          <a href="assets/Riley_Cody_Resume.pdf" target="_blank" class="btn btn-primary">Download Resume</a>
+          <a href="#projects" class="btn btn-secondary">Explore Projects ↓</a>
+        </div>
+      </div>
+
+      <div class="hero-portrait-wrap">
+        <div class="portrait-glow"></div>
+        <img src="assets/me_cutout.png" alt="Portrait of Me" class="hero-portrait" />
+      </div>
+    </div>
+  </section>
+
+  <main class="deck-wrapper">
+
+    <section id="projects" class="slide deck-slide projects-slideshow-slide" data-section="projects">
+      <img src="assets/titans/Cyborg.png" alt="Cyborg" class="character-img cyborg-img" />
+      <div class="cyborg-diagonal-blast" aria-hidden="true"></div>
+
+      <div class="slide-content slideshow-layout">
+        <div class="slideshow-header">
+          <div>
+            <span class="slide-eyebrow">PROJECTS</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+
+          <div class="slideshow-controls">
+            <button type="button" id="prev-project" class="btn btn-secondary">← Prev</button>
+            <span id="slide-counter" class="slide-counter">1 / 4</span>
+            <button type="button" id="next-project" class="btn btn-primary">Next →</button>
+          </div>
+        </div>
+
+        <div class="red-project-bubble" id="blue-project-circle">
+          <div class="project-circle-inner" id="project-slides-container">
+
+            <article class="project-slide-item is-current" data-index="0">
+              <div class="project-top-meta">
+                <span class="project-badge">SQL &amp; Python</span>
+                <h3 class="project-title">Marvel Rivals Meta Analysis</h3>
+              </div>
+              <div class="project-video-wrap">
+                <video controls muted loop playsinline preload="metadata">
+                  <source src="assets/demos/MarvelRivalsMeta.mp4" type="video/mp4" />
+                </video>
+              </div>
+              <p class="project-desc">
+                <strong>Goal:</strong> In my attempt to finally rank up to “Grandmaster” in Marvel Rivals, I made a “Rivals Meta Tracker” to determine the characters with the highest win and ban rates across “Gold” to “Diamond” ranks to give me the best chance at reaching it.
+              </p>
+              <p class="project-desc">
+                <strong>Build:</strong> I scraped data from trusted Rivals tracker and official Marvel Rivals Hero Statistics sites to create the most accurate stat representation for “Gold” through “Diamond” ranks. I then created a SQL dashboard and graph visualizations to highlight the data in an easy-to-read format on Streamlit.
+              </p>
+              <a href="https://github.com/CodyBR-1/Marvel-Rivals-Analytics" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View GitHub Repo</a>
+            </article>
+
+            <article class="project-slide-item" data-index="1">
+              <div class="project-top-meta">
+                <span class="project-badge">Python &amp; Tableau</span>
+                <h3 class="project-title">Oreo Flavor Recommendation</h3>
+              </div>
+              <div class="project-video-wrap">
+                <video controls muted loop playsinline preload="metadata">
+                  <source src="assets/demos/OreoFlavorRecommendation.mp4" type="video/mp4" />
+                </video>
+              </div>
+              <p class="project-desc">
+                <strong>Goal:</strong> Whilst looking at all of the flavors in the 2026 “Twist, Lick, Vote” competition, I wondered if my friends and I were to make flavors, which one would be the most popular?
+              </p>
+              <p class="project-desc">
+                <strong>Build:</strong> I used Python to develop a synthetic dataset with me and my friends' made-up flavors to best model market viability against 14 of Oreo’s official flavors. I then transferred that data into Tableau to create a dashboard to see how our flavors compared. After, I wrote a Business Requirements Document to explain KPIs, target demographic, and risk mitigation strategies for the winner (my flavor), “Oreo Milkshake”.
+              </p>
+              <a href="https://github.com/CodyBR-1/Oreo-Flavor-Recommendation" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View GitHub Repo</a>
+            </article>
+
+            <article class="project-slide-item" data-index="2">
+              <div class="project-top-meta">
+                <span class="project-badge">Python &amp; SQL</span>
+                <h3 class="project-title">Degree Progress Planner</h3>
+              </div>
+              <div class="project-video-wrap">
+                <video controls muted loop playsinline preload="metadata">
+                  <source src="assets/demos/DegreeProgressPlanner.mp4" type="video/mp4" />
+                </video>
+              </div>
+              <p class="project-desc">
+                <strong>Goal:</strong> After my 2nd semester at Florida Tech, I wanted a visual degree path rather than being overwhelmed by all of the credits I need to get my diploma. So, I created a “Progress Planner” that allowed me to see what-ifs and a visual, semester-by-semester path instead of fully relying on my Advisor or the confusing CIS credits required sheets.
+              </p>
+              <p class="project-desc">
+                <strong>Build:</strong> I transferred all of the credits required for my degree into a SQL database and organized them by elective or CIS core courses. I then used Python to calculate the courses I’ve taken and the courses still required to determine my graduation date. I also integrated the information into Streamlit to allow me to interchange courses I have or want to take and see how it will affect my graduation date.
+              </p>
+              <a href="https://github.com/CodyBR-1/Degree-Planner-" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View GitHub Repo</a>
+            </article>
+
+            <article class="project-slide-item" data-index="3">
+              <div class="project-top-meta">
+                <span class="project-badge">Python, Java, HTML5, &amp; CSS3</span>
+                <h3 class="project-title">Marvel vs. DC Chess</h3>
+              </div>
+              <div class="project-video-wrap">
+                <video controls muted loop playsinline preload="metadata">
+                  <source src="assets/demos/DCvMarvelChess.mp4" type="video/mp4" />
+                </video>
+              </div>
+              <p class="project-desc">
+                <strong>Goal:</strong> After playing one too many Chess matches, I wondered how the game could change if each piece had more abilities. What if your knight can move 4 spaces? What if your bishop could change space colors? How would the game change? To answer these questions, I decided to make my own superhero chess game that combines traditional chess mechanics with superhero-inspired abilities.
+              </p>
+              <p class="project-desc">
+                <strong>Build:</strong> I used Python to implement the game rules and legal movements, then Java to create the game pieces, move highlighting, and hero abilities. I built the 8×8 chessboard with HTML5 and CSS3, using hover tooltips, hero badges, and animations. Finally, I used Uvicorn to launch the application and implemented AI difficulty levels to allow players to play against AI opponents.
+              </p>
+              <a href="https://github.com/CodyBR-1/Marvel-v-DC-Chess" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View GitHub Repo</a>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="slide-dots" aria-label="Project slides">
+          <button type="button" class="dot active" data-go="0" aria-label="Project 1"></button>
+          <button type="button" class="dot" data-go="1" aria-label="Project 2"></button>
+          <button type="button" class="dot" data-go="2" aria-label="Project 3"></button>
+          <button type="button" class="dot" data-go="3" aria-label="Project 4"></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="background" class="slide deck-slide starfire-single-slide" data-section="about">
+      <img src="assets/titans/Starfire.png" alt="Starfire" class="character-img starfire-img" />
+      <div class="starfire-single-blast" aria-hidden="true"></div>
+
+      <div class="slide-content green-background-card starfire-content">
+        <span class="slide-eyebrow green-eyebrow">ABOUT ME</span>
+        <h2 class="section-title">Background</h2>
+        <div class="green-placeholder-box">
+          <p class="placeholder-note">I am a dedicated student with intermediate knowledge of SQL, Python, JavaScript, and R, along with proficiency in Google Workspace and Microsoft Office 365, eventually seeking a full-time role as a Business Analyst or Data Analyst (upon graduation). In my free time, I enjoy playing games such as Marvel Rivals, Madden, and Street Fighter in an esports community that my friends and I organize on Discord. Through this, I have learned skills like leadership, collaboration, and creative problem-solving. To unwind, I also love to read comics, work out, and try new foods.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="quotes" class="slide deck-slide arsenal-slide" data-section="about">
+      <img src="assets/titans/RoyHarper.png" alt="Red Arrow" class="character-img redarrow-img" />
+
+      <div class="slide-content quotes-container">
+        <span class="slide-eyebrow">ABOUT ME</span>
+        <h2 class="section-title">Quotes I Live By</h2>
+
+        <div class="arrow-volley">
+          <div class="arrow-quote-banner" style="--delay: 0.1s;">
+            <img src="assets/titans/RoyHarperArrow%20.png" alt="" class="arrow-bg-png" aria-hidden="true" />
+            <div class="arrow-shaft-text">
+              <p>“The only fool bigger than the person who knows it all is the person who argues with them.”</p>
+            </div>
+          </div>
+
+          <div class="arrow-quote-banner" style="--delay: 0.35s;">
+            <img src="assets/titans/RoyHarperArrow%20.png" alt="" class="arrow-bg-png" aria-hidden="true" />
+            <div class="arrow-shaft-text">
+              <p>“I see the way the world could be. A world where ideas can be built, where imagination can be unleashed.”</p>
+            </div>
+          </div>
+
+          <div class="arrow-quote-banner" style="--delay: 0.6s;">
+            <img src="assets/titans/RoyHarperArrow%20.png" alt="" class="arrow-bg-png" aria-hidden="true" />
+            <div class="arrow-shaft-text">
+              <p>“I can believe it as much as I want in my own head, but I have to prove it to myself as well.”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <section id="off-the-clock" class="slide deck-slide raven-slide" data-section="about">
+      <img src="assets/titans/Raven.png" alt="Raven" class="character-img raven-img" />
+
+      <div class="slide-content">
+        <div class="raven-header-offset">
+          <span class="slide-eyebrow">ABOUT ME</span>
+          <h2 class="section-title">What I'm Building Toward</h2>
+        </div>
+
+        <div class="raven-photo-grid">
+          <div class="dark-aura-frame" style="--delay: 0.1s;">
+            <div class="raven-hand-ray"></div>
+            <div class="aura-photo-slot aura-focus-card">
+              <h3 class="focus-card-title">Skills</h3>
+              <p class="focus-card-desc">
+                Strengthening my skills in statistics, Java, and SQL, and improving my ability to navigate ambiguity and second-order effects.
+              </p>
+              <div class="focus-pills">
+                <span>Statistics</span>
+                <span>SQL</span>
+                <span>Java</span>
+                <span>Second-Order Thinking</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dark-aura-frame" style="--delay: 0.25s;">
+            <div class="raven-hand-ray"></div>
+            <div class="aura-photo-slot aura-focus-card">
+              <h3 class="focus-card-title">Internships</h3>
+              <p class="focus-card-desc">
+               Looking forward to 2027 internship roles in Data Analytics, Business Analytics, or Information Technology.
+              </p>
+              <div class="focus-pills">
+                <span>Data Analysis</span>
+                <span>Business Analysis</span>
+                <span>IT</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dark-aura-frame" style="--delay: 0.4s;">
+            <div class="raven-hand-ray"></div>
+            <div class="aura-photo-slot aura-focus-card">
+              <h3 class="focus-card-title">Academics</h3>
+              <p class="focus-card-desc">
+                Completing my B.S. in CIS by Spring 2029.
+              </p>
+              <div class="focus-pills">
+                <span>Information Systems</span>
+                <span>Graduation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="links" class="slide deck-slide flash-slide" data-section="links">
+      <div class="flash-center-lane">
+        <svg class="wally-lightning-svg" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="wallyBoltGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.2" />
+              <stop offset="25%" stop-color="#38BDF8" />
+              <stop offset="55%" stop-color="#FFFFFF" />
+              <stop offset="80%" stop-color="#0284C7" />
+              <stop offset="100%" stop-color="#FFFFFF" />
+            </linearGradient>
+            <filter id="wallyGlow" x="-10%" y="-40%" width="120%" height="180%">
+              <feGaussianBlur stdDeviation="5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <polyline
+            class="wally-bolt-path"
+            points="10,55 95,18 185,88 280,22 375,86 470,24 565,88 660,22 755,86 850,24 945,84 1045,28 1190,55"
+            fill="none"
+            stroke="url(#wallyBoltGrad)"
+            stroke-width="8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            filter="url(#wallyGlow)"
+          />
+        </svg>
+
+        <div class="trail-links-row">
+          <a href="assets/Riley_Cody_Resume.pdf" target="_blank" class="trail-link-pill" style="--delay: 0.2s;">
+            <span class="link-tag">PDF</span>
+            <strong>Resume</strong>
+          </a>
+
+          <a href="https://github.com/CodyBR-1" target="_blank" class="trail-link-pill" style="--delay: 0.35s;">
+            <span class="link-tag">URL</span>
+            <strong>GitHub</strong>
+          </a>
+
+          <a href="https://www.linkedin.com/in/cody-b-riley/" target="_blank" class="trail-link-pill" style="--delay: 0.35s;">
+            <span class="link-tag">URL</span>
+            <strong>Linkedin</strong>
+          </a>
+
+          <button type="button" class="trail-link-pill copy-email-btn" data-email="riley.codyb@gmail.com" style="--delay: 0.65s;">
+            <span class="link-tag">Gmail</span>
+            <strong id="email-label">Copy Email</strong>
+          </button>
+        </div>
+
+        <img src="assets/titans/Flash.png" alt="Kid Flash" class="character-img flash-center-img" />
+      </div>
+
+      <footer class="slide-footer">
+        <p>© 2026 Cody Riley</p>
+      </footer>
+    </section>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
